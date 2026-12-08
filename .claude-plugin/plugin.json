@@ -1,0 +1,48 @@
+{
+  "name": "token-meter",
+  "version": "0.2.0",
+  "description": "Tokens and share of the 5-hour limit for every task in a session, with pixel Clawd, color bars and a history pane (/tokens)",
+  "author": {
+    "name": "GRAF505"
+  },
+  "repository": "https://github.com/GRAF505/token-meter",
+  "license": "MIT",
+  "keywords": [
+    "tokens",
+    "usage",
+    "rate-limit",
+    "meter",
+    "pixel-art"
+  ],
+  "types": "./types/index.d.ts",
+  "userConfig": {
+    "lang": {
+      "type": "string",
+      "title": "Language",
+      "description": "Interface language: en or ru",
+      "options": [
+        "en",
+        "ru"
+      ],
+      "default": "en"
+    },
+    "showLimit": {
+      "type": "boolean",
+      "title": "Show limit row",
+      "description": "Show the 5-hour limit row above the prompt. Turn off if another mod already shows the limit",
+      "default": true
+    },
+    "showTitles": {
+      "type": "boolean",
+      "title": "Show task titles",
+      "description": "Show the start of each prompt in the history (secrets are masked). Off: Task 1, Task 2…",
+      "default": true
+    },
+    "greet": {
+      "type": "boolean",
+      "title": "Greeting toast",
+      "description": "Show a toast when the mod loads",
+      "default": false
+    }
+  }
+}

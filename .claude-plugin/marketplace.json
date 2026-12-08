@@ -1,0 +1,14 @@
+{
+  "name": "token-meter",
+  "owner": {
+    "name": "GRAF505"
+  },
+  "description": "token-meter: tokens and 5-hour limit share per task for Claude Code",
+  "plugins": [
+    {
+      "name": "token-meter",
+      "source": "./",
+      "description": "Tokens and share of the 5-hour limit for every task, with pixel Clawd and color bars"
+    }
+  ]
+}
