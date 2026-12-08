@@ -50,7 +50,7 @@ In the desktop app: click **+** next to the prompt box, then **Plugins**, **Add 
 Change them in `/config`, or in `settings.json`:
 
 ```json
-"pluginConfigs": { "token-meter": { "options": { "lang": "ru" } } }
+"pluginConfigs": { "token-meter@token-meter": { "options": { "lang": "ru" } } }
 ```
 
 ## Privacy

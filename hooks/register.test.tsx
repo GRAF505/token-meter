@@ -13,7 +13,7 @@ const PANE = {
   props: { title: 'Tokens per task', isFocused: false, bodyColumns: 100, placement: 'dock', scroll: { offset: 0, bodyRows: 20 }, view: {} },
 } as const
 
-// стоит на месте движка: usage, redact и ответ модели с фиксированным usage
+// stands in for the engine: usage, redact and a model response with fixed usage
 function engine(on: any, pct?: number) {
   on('session.usage', () => ({
     value: { rateLimits: pct === undefined ? [] : [{ kind: 'five_hour', percentUsed: pct }], cost: { usd: 1 }, context: {} },
